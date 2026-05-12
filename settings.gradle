@@ -1,0 +1,4 @@
+rootProject.name = 'msa-product-order'
+
+include 'product-service'
+include 'order-service'
